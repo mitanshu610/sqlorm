@@ -1,0 +1,12 @@
+# Core dependencies
+asyncpg>=0.29.0
+
+# SQLAlchemy (async)
+sqlalchemy[asyncio]>=2.0.0
+
+# Tortoise ORM
+tortoise-orm>=0.20.0
+
+# Optional: for advanced visualization
+# matplotlib>=3.8.0
+# pandas>=2.1.0

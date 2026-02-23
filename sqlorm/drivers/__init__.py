@@ -1,3 +1,3 @@
-from sqlorm.drivers.asyncpg import AsyncpgDriver
+from sqlorm.drivers.asyncpg import AsyncpgEngine
 
-__all__ = ["AsyncpgDriver"]
+__all__ = ["AsyncpgEngine"]

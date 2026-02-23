@@ -1,7 +1,7 @@
 from sqlorm.types import DRIVERS_MAP, Drivers
 
 
-class DatabaseConnection:
+class AsyncSession:
 
     def __init__(
         self,
@@ -24,4 +24,4 @@ class DatabaseConnection:
             )
 
     async def get_async_session(self):
-        return await self.connector.get_connector_object(self.min_pool_size, self.max_pool_size, self.driver_kwargs)
+        return await self.connector(database_url=self.database_url).get_connection_from_pool(self.min_pool_size, self.max_pool_size)

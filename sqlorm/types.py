@@ -2,7 +2,7 @@ import enum
 from dataclasses import dataclass
 from typing import Callable
 
-from sqlorm.drivers import AsyncpgDriver
+from sqlorm.drivers.asyncpg import AsyncpgEngine
 
 
 @dataclass(frozen=True)
@@ -18,5 +18,5 @@ class Drivers(enum.Enum):
     ASYNCPG = "asyncpg"
 
 DRIVERS_MAP = {
-    Drivers.ASYNCPG.value : AsyncpgDriver
+    Drivers.ASYNCPG.value : AsyncpgEngine
 }
